@@ -7,25 +7,21 @@ const appData = {
   galerias: [
     {
       "id": 1,
-      "titulo": "Vacaciones de Verano",
-      "descripcion": "Fotos de las vacaciones familiares",
+      "titulo": "Nuestras Fiestas",
+      "descripcion": "Fotos de fiestas que hemos pasado juntos",
       "fotos": [
-        "https://picsum.photos/400/300?random=1",
-        "https://picsum.photos/400/300?random=2",
-        "https://picsum.photos/400/300?random=3",
-        "https://picsum.photos/400/300?random=4"
+        "assets/images/sept.jpg",
       ]
     },
     {
       "id": 2,
-      "titulo": "Cumpleaños",
-      "descripcion": "Celebraciones especiales",
+      "titulo": "Favoritas",
+      "descripcion": "Fotos sin tema particular, de las favoritas",
       "fotos": [
-        "https://picsum.photos/400/300?random=5",
-        "https://picsum.photos/400/300?random=6",
-        "https://picsum.photos/400/300?random=7",
-        "https://picsum.photos/400/300?random=8",
-        "https://picsum.photos/400/300?random=9"
+        "assets/images/fav01.jpg",
+        "assets/images/fav02.jpg",
+        "assets/images/fav03.jpg",
+        "assets/images/fav04.jpg"
       ]
     },
     {
@@ -164,15 +160,15 @@ Y bajo ese cielo, bajo esta lluvia de certezas que nos envuelve, con el corazón
   citas: [
     {
       "id": 1,
-      "fecha": "2025-10-15",
-      "hora": "10:00",
-      "descripcion": "Reunión con el dentista"
+      "fecha": "2025-09-30",
+      "hora": "22:20",
+      "descripcion": "Ida al cine a ver Demon Slayer"
     },
     {
       "id": 2,
-      "fecha": "2025-10-20",
-      "hora": "15:30",
-      "descripcion": "Cumpleaños de María"
+      "fecha": "2025-09-30",
+      "hora": "23:59",
+      "descripcion": "Olita"
     }
   ]
 };
